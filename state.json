@@ -18,7 +18,11 @@
     "2611.34292v1",
     "2611.34813v1",
     "2611.34414v1",
-    "2611.34237v1"
+    "2611.34237v1",
+    "2612.04234v1",
+    "2612.03697v1",
+    "2612.03557v1",
+    "2612.03566v1"
   ],
   "history": [
     {
@@ -222,6 +226,50 @@
           "link": "http://arxiv.org/abs/2611.34237v1",
           "cats": [
             "cs.CV"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Trust in agent-written code is being tested from the inside out: defects, caches, and kernels",
+      "papers": [
+        {
+          "id": "2612.04234v1",
+          "pub": "2026-12-02T17:48:11+00:00",
+          "title": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System",
+          "link": "http://arxiv.org/abs/2612.04234v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.03697v1",
+          "pub": "2026-12-02T12:04:10+00:00",
+          "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
+          "link": "http://arxiv.org/abs/2612.03697v1",
+          "cats": [
+            "cs.CR"
+          ]
+        },
+        {
+          "id": "2612.03557v1",
+          "pub": "2026-12-02T10:11:34+00:00",
+          "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
+          "link": "http://arxiv.org/abs/2612.03557v1",
+          "cats": [
+            "cs.CR",
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.03566v1",
+          "pub": "2026-12-02T10:22:40+00:00",
+          "title": "Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?",
+          "link": "http://arxiv.org/abs/2612.03566v1",
+          "cats": [
+            "cs.NI"
           ]
         }
       ]
