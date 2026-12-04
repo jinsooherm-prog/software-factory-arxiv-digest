@@ -22,7 +22,14 @@
     "2612.04234v1",
     "2612.03697v1",
     "2612.03557v1",
-    "2612.03566v1"
+    "2612.03566v1",
+    "2612.06202v1",
+    "2612.05815v1",
+    "2612.05893v1",
+    "2612.06172v1",
+    "2612.05904v1",
+    "2612.05657v1",
+    "2612.05675v1"
   ],
   "history": [
     {
@@ -270,6 +277,83 @@
           "link": "http://arxiv.org/abs/2612.03566v1",
           "cats": [
             "cs.NI"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Coding agents are being audited, benchmarked, and set loose on their own infrastructure",
+      "papers": [
+        {
+          "id": "2612.06202v1",
+          "pub": "2026-12-03T18:17:56+00:00",
+          "title": "Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations",
+          "link": "http://arxiv.org/abs/2612.06202v1",
+          "cats": [
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.05815v1",
+          "pub": "2026-12-03T14:33:49+00:00",
+          "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+          "link": "http://arxiv.org/abs/2612.05815v1",
+          "cats": [
+            "cs.DC",
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.05893v1",
+          "pub": "2026-12-03T15:17:55+00:00",
+          "title": "Diagnosing State Validity in Agent-Generated Code",
+          "link": "http://arxiv.org/abs/2612.05893v1",
+          "cats": [
+            "cs.AI",
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.06172v1",
+          "pub": "2026-12-03T18:00:42+00:00",
+          "title": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
+          "link": "http://arxiv.org/abs/2612.06172v1",
+          "cats": [
+            "cs.AI",
+            "cs.CL",
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.05904v1",
+          "pub": "2026-12-03T15:26:29+00:00",
+          "title": "Where Did This Come From, and Why? Giving Agents the Computation and Intent Behind Every Output with marimo-lens",
+          "link": "http://arxiv.org/abs/2612.05904v1",
+          "cats": [
+            "cs.HC",
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.05657v1",
+          "pub": "2026-12-03T13:15:15+00:00",
+          "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+          "link": "http://arxiv.org/abs/2612.05657v1",
+          "cats": [
+            "cs.AI",
+            "cs.LG",
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.05675v1",
+          "pub": "2026-12-03T13:26:12+00:00",
+          "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+          "link": "http://arxiv.org/abs/2612.05675v1",
+          "cats": [
+            "cs.AI",
+            "cs.CL"
           ]
         }
       ]
