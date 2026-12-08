@@ -29,7 +29,10 @@
     "2612.06172v1",
     "2612.05904v1",
     "2612.05657v1",
-    "2612.05675v1"
+    "2612.05675v1",
+    "2612.11350v1",
+    "2612.11230v1",
+    "2612.11280v1"
   ],
   "history": [
     {
@@ -354,6 +357,42 @@
           "cats": [
             "cs.AI",
             "cs.CL"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Coding agents are outgrowing the IDE, taking over fuzzing, infra, and science",
+      "papers": [
+        {
+          "id": "2612.11350v1",
+          "pub": "2026-12-07T15:54:42+00:00",
+          "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+          "link": "http://arxiv.org/abs/2612.11350v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI",
+            "cs.CR"
+          ]
+        },
+        {
+          "id": "2612.11230v1",
+          "pub": "2026-12-07T14:54:33+00:00",
+          "title": "SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents",
+          "link": "http://arxiv.org/abs/2612.11230v1",
+          "cats": [
+            "cs.DC"
+          ]
+        },
+        {
+          "id": "2612.11280v1",
+          "pub": "2026-12-07T15:17:47+00:00",
+          "title": "Programmatic Discovery of Physical Dynamics",
+          "link": "http://arxiv.org/abs/2612.11280v1",
+          "cats": [
+            "cs.AI",
+            "cs.LG"
           ]
         }
       ]
