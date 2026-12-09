@@ -32,7 +32,11 @@
     "2612.05675v1",
     "2612.11350v1",
     "2612.11230v1",
-    "2612.11280v1"
+    "2612.11280v1",
+    "2612.13150v1",
+    "2612.13330v1",
+    "2612.13254v1",
+    "2612.13627v1"
   ],
   "history": [
     {
@@ -392,6 +396,56 @@
           "link": "http://arxiv.org/abs/2612.11280v1",
           "cats": [
             "cs.AI",
+            "cs.LG"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "Coding agents get sharper tools: better search, stricter specs, verified delivery",
+      "papers": [
+        {
+          "id": "2612.13150v1",
+          "pub": "2026-12-08T13:18:06+00:00",
+          "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+          "link": "http://arxiv.org/abs/2612.13150v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI",
+            "cs.CL"
+          ]
+        },
+        {
+          "id": "2612.13330v1",
+          "pub": "2026-12-08T15:03:10+00:00",
+          "title": "Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
+          "link": "http://arxiv.org/abs/2612.13330v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI",
+            "cs.CL",
+            "cs.HC"
+          ]
+        },
+        {
+          "id": "2612.13254v1",
+          "pub": "2026-12-08T14:17:54+00:00",
+          "title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
+          "link": "http://arxiv.org/abs/2612.13254v1",
+          "cats": [
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.13627v1",
+          "pub": "2026-12-08T18:14:05+00:00",
+          "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+          "link": "http://arxiv.org/abs/2612.13627v1",
+          "cats": [
+            "cs.PL",
+            "cs.AR",
+            "cs.DC",
             "cs.LG"
           ]
         }
