@@ -36,7 +36,16 @@
     "2612.13150v1",
     "2612.13330v1",
     "2612.13254v1",
-    "2612.13627v1"
+    "2612.13627v1",
+    "2612.15283v1",
+    "2612.15051v1",
+    "2612.14924v1",
+    "2612.15434v1",
+    "2612.15219v1",
+    "2612.15395v1",
+    "2612.14604v1",
+    "2612.14807v1",
+    "2612.14747v1"
   ],
   "history": [
     {
@@ -447,6 +456,100 @@
             "cs.AR",
             "cs.DC",
             "cs.LG"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Coding agents are writing the engines, fixing the tests, and now editing the weights too",
+      "papers": [
+        {
+          "id": "2612.15283v1",
+          "pub": "2026-12-09T16:48:21+00:00",
+          "title": "AI agents write the fastest GPU molecular dynamics engine",
+          "link": "http://arxiv.org/abs/2612.15283v1",
+          "cats": [
+            "physics.comp-ph",
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.15051v1",
+          "pub": "2026-12-09T14:21:59+00:00",
+          "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+          "link": "http://arxiv.org/abs/2612.15051v1",
+          "cats": [
+            "cs.AR",
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.14924v1",
+          "pub": "2026-12-09T12:58:55+00:00",
+          "title": "OpenFrogNano: Training 4B Coding Agents via Loop RL",
+          "link": "http://arxiv.org/abs/2612.14924v1",
+          "cats": [
+            "cs.LG"
+          ]
+        },
+        {
+          "id": "2612.15434v1",
+          "pub": "2026-12-09T18:33:26+00:00",
+          "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+          "link": "http://arxiv.org/abs/2612.15434v1",
+          "cats": [
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.15219v1",
+          "pub": "2026-12-09T16:06:50+00:00",
+          "title": "Diffo: Differential Auditing of Formalizations of Code",
+          "link": "http://arxiv.org/abs/2612.15219v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI",
+            "cs.LO",
+            "cs.PL"
+          ]
+        },
+        {
+          "id": "2612.15395v1",
+          "pub": "2026-12-09T18:06:25+00:00",
+          "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+          "link": "http://arxiv.org/abs/2612.15395v1",
+          "cats": [
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.14604v1",
+          "pub": "2026-12-09T09:02:42+00:00",
+          "title": "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System",
+          "link": "http://arxiv.org/abs/2612.14604v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.14807v1",
+          "pub": "2026-12-09T11:29:09+00:00",
+          "title": "Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap",
+          "link": "http://arxiv.org/abs/2612.14807v1",
+          "cats": [
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.14747v1",
+          "pub": "2026-12-09T10:36:33+00:00",
+          "title": "From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming",
+          "link": "http://arxiv.org/abs/2612.14747v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI"
           ]
         }
       ]

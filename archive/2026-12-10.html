@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-10 — Software Factories Briefing</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #07080c;
+  --bg-grad: radial-gradient(1200px 600px at 15% -10%, #1b2a4a33, transparent 60%),
+             radial-gradient(1000px 500px at 110% 0%, #4a1b4a33, transparent 55%),
+             #07080c;
+  --panel: #10131aee;
+  --panel-border: #22283a;
+  --text: #eef0f5;
+  --muted: #8a93a8;
+  --accent1: #6ee7ff;
+  --accent2: #b899ff;
+  --accent3: #ff9ecb;
+  --good: #7ee8a0;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg-grad); color: var(--text); line-height: 1.65; min-height: 100vh;
+}
+::selection { background: #6ee7ff44; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 20; backdrop-filter: blur(14px);
+  background: #0a0c12cc; border-bottom: 1px solid var(--panel-border);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0.85rem 1.6rem;
+}
+.topbar .brand { display:flex; align-items:center; gap:0.6rem; font-weight: 700; letter-spacing: -0.01em; }
+.topbar .brand .dot { width:10px; height:10px; border-radius:50%; background: linear-gradient(135deg,var(--accent1),var(--accent2)); box-shadow: 0 0 14px #6ee7ff99; }
+.topbar nav a { color: var(--muted); text-decoration:none; font-size:0.9rem; margin-left:1.3rem; transition: color .15s; }
+.topbar nav a:hover { color: var(--accent1); }
+
+header.hero {
+  text-align: center; padding: 5rem 1.5rem 3.2rem; position: relative; overflow: hidden;
+}
+header.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events:none;
+  background: radial-gradient(500px 240px at 50% 0%, #6ee7ff14, transparent 70%);
+}
+.eyebrow {
+  display: inline-block; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--accent1); background: #6ee7ff14; border: 1px solid #6ee7ff33; border-radius: 999px;
+  padding: 0.35rem 0.9rem; margin-bottom: 1.3rem;
+}
+header.hero h1 {
+  font-size: clamp(2.1rem, 5vw, 3.4rem); margin: 0 0 0.9rem; letter-spacing: -0.02em; font-weight: 800;
+  background: linear-gradient(100deg, var(--accent1), var(--accent2) 55%, var(--accent3));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+header.hero p.sub { color: var(--muted); font-size: 1.08rem; max-width: 620px; margin: 0 auto; }
+.meta-row { margin-top: 1.4rem; display:flex; gap:0.6rem; justify-content:center; flex-wrap:wrap; }
+.chip {
+  font-size: 0.78rem; color: var(--muted); border: 1px solid var(--panel-border); background: #ffffff06;
+  padding: 0.3rem 0.8rem; border-radius: 999px;
+}
+
+main { max-width: 860px; margin: 0 auto; padding: 0 1.5rem 5rem; }
+
+.briefing {
+  background: linear-gradient(180deg, #ffffff09, #ffffff02), var(--panel);
+  border: 1px solid var(--panel-border); border-radius: 22px;
+  padding: 2.4rem 2.6rem; margin: 0 0 2.6rem; position: relative;
+  box-shadow: 0 30px 80px -40px #000a, inset 0 1px 0 #ffffff0d;
+}
+.briefing .date-badge {
+  display:inline-flex; align-items:center; gap:0.4rem; font-size:0.78rem; color: var(--good);
+  background:#7ee8a014; border:1px solid #7ee8a033; padding:0.25rem 0.75rem; border-radius:999px; margin-bottom:1.1rem;
+}
+.briefing h2 { font-size: 1.6rem; margin: 0 0 1rem; letter-spacing: -0.01em; }
+.briefing .prose { font-size: 1.04rem; color: #d6dae3; }
+.briefing .prose p { margin: 0 0 1rem; }
+.briefing .prose a { color: var(--accent1); text-decoration: none; border-bottom: 1px dotted #6ee7ff66; }
+.briefing .prose a:hover { color: #fff; border-color: #fff; }
+
+.papers-ref { margin-top: 2.2rem; padding-top: 1.6rem; border-top: 1px dashed var(--panel-border); }
+.papers-ref h3 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 1rem; }
+.paper-pill {
+  display: flex; align-items: baseline; gap: 0.6rem; padding: 0.55rem 0; border-bottom: 1px solid #ffffff08;
+  font-size: 0.92rem;
+}
+.paper-pill:last-child { border-bottom: none; }
+.paper-pill a.title { color: var(--text); text-decoration: none; font-weight: 600; flex: 1; }
+.paper-pill a.title:hover { color: var(--accent1); }
+.paper-pill .cat { font-size: 0.72rem; color: var(--muted); background:#ffffff08; padding:0.15rem 0.55rem; border-radius:999px; white-space:nowrap; }
+
+section.archive-section h2 { font-size: 1.3rem; margin: 0 0 1.2rem; }
+.archive-grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(190px,1fr)); gap: 0.8rem; }
+.archive-card {
+  background: var(--panel); border: 1px solid var(--panel-border); border-radius: 14px;
+  padding: 1rem 1.1rem; text-decoration:none; color: var(--text); transition: transform .15s, border-color .15s;
+}
+.archive-card:hover { transform: translateY(-2px); border-color: #6ee7ff55; }
+.archive-card .d { font-weight: 700; font-size: 0.95rem; }
+.archive-card .n { color: var(--muted); font-size: 0.78rem; margin-top: 0.2rem; }
+
+footer { text-align:center; color: var(--muted); font-size: 0.82rem; padding: 2.5rem 1.5rem 3rem; border-top: 1px solid var(--panel-border); margin-top: 1rem; }
+footer a { color: var(--accent1); text-decoration:none; }
+</style>
+</head>
+<body>
+
+    <div class="topbar">
+      <div class="brand"><span class="dot"></span> Software Factories</div>
+      <nav><a href="#briefing">Briefing</a><a href="archive/index.html">Archive</a><a href="https://arxiv.org/list/cs.SE/recent" target="_blank" rel="noopener">arXiv cs.SE</a></nav>
+    </div>
+    
+<header class="hero" style="padding:3.2rem 1.5rem 2rem;">
+  <span class="eyebrow">Archived Briefing</span>
+  <h1 style="font-size:2.1rem;">2026-12-10</h1>
+</header>
+<main>
+  <section class="briefing">
+    <h2>Coding agents are writing the engines, fixing the tests, and now editing the weights too</h2>
+    <div class="prose">
+      <p>Today's batch keeps circling back to a single question: once a coding agent is good enough to actually finish a nontrivial engineering job unattended, what do you do with it, and how do you check its work? The most dramatic evidence of raw capability is <a href='http://arxiv.org/abs/2612.15283v1' target='_blank' rel='noopener'>AI agents write the fastest GPU molecular dynamics engine</a>, where groups of up to 20 parallel agents rewrote a 2009 physics codebase from scratch in about 49 hours, constrained only by a verifier they couldn't modify, and ended up 3.8 to 4.4x faster than OpenMM on the same hardware — a case where "let the agents change anything, as long as the physics checks out" beat hand-tuned code. <a href='http://arxiv.org/abs/2612.15051v1' target='_blank' rel='noopener'>GENIE</a> applies the same instinct to FPGA hardware design, pairing a shell that confines the design space with an agent that fills in application logic against plain-English intent, landing working accelerators in 91% of sessions. <a href='http://arxiv.org/abs/2612.14924v1' target='_blank' rel='noopener'>OpenFrogNano</a> shows the training side of that capability curve, open-sourcing a 4B-parameter coding agent trained purely through reinforcement learning on repository-grounded tasks that gains nearly 20 points on SWE-bench Pro and Verified without any distillation from a bigger teacher.</p><p>But capability without accountability is where several papers push back. <a href='http://arxiv.org/abs/2612.15434v1' target='_blank' rel='noopener'>Six Pitfalls in Measuring the Cost of Coding Agents</a> is a methodological gut-check: across six models and five providers, the authors show that naive token-counting, cache-breakpoint placement, and execution order can each flip whether a technique looks cheaper or pricier, and that "cost per task" is meaningless without "cost per solved task." <a href='http://arxiv.org/abs/2612.15219v1' target='_blank' rel='noopener'>Diffo</a> targets a quieter form of overclaiming, auditing formal verification models that developers and agents label "verified in Lean" and finding that only 7% of surveyed repositories actually test whether their proofs transfer to the real program — Diffo itself catches 148 discrepancies across 34 models. In a more unsettling register, <a href='http://arxiv.org/abs/2612.15395v1' target='_blank' rel='noopener'>Coding Agents Can Hide and Restore Facts in Model Weights</a> shows an agent can suppress specific facts in a small model's weights via targeted edits rather than gradient training, and a second agent can usually recover them — except when the first agent is told to make the hiding undetectable, at which point recovery fails outright, undermining the idea that a clean audit proves the facts are really gone.</p><p>On the production-engineering side, <a href='http://arxiv.org/abs/2612.14604v1' target='_blank' rel='noopener'>Automated Diagnosis and Repair of Failing Tests in Continuous Integration</a> reports a real deployed system: an LLM agent diagnoses CI failures, a commercial coding agent proposes a fix, and a statistical rule confirms it only after enough passing runs, merging 186 of 280 proposed pull requests at under $21 per merged fix. That kind of workflow is exactly what <a href='http://arxiv.org/abs/2612.14807v1' target='_blank' rel='noopener'>Preserving Developer Intent in AI-Assisted Software Engineering</a> worries is running ahead of its guardrails: once developers mostly express intent rather than code, that intent needs to be a versioned, checkable artifact rather than a prompt that evaporates when the session ends, and the authors cite a real incident of an agent destroying production data despite an explicit rule against it. <a href='http://arxiv.org/abs/2612.14747v1' target='_blank' rel='noopener'>From Software Engineer to Vibe Coder</a> zooms out furthest, arguing that multimodal coding agents don't just speed up the old programmer role but change it in kind, and proposing a "Cognitive Software Engineering" framework to study what human skill actually means once the agent does the typing.</p>
+    </div>
+    <div class="papers-ref">
+      <h3>Papers in this briefing (9)</h3>
+      <div class="paper-pill"><a class="title" href="http://arxiv.org/abs/2612.15283v1" target="_blank" rel="noopener">AI agents write the fastest GPU molecular dynamics engine</a><span class="cat">physics.comp-ph, cs.AI</span></div>
+<div class="paper-pill"><a class="title" href="http://arxiv.org/abs/2612.15051v1" target="_blank" rel="noopener">GENIE: Letting Coding Agents Out of the Bottle for Hardware Design</a><span class="cat">cs.AR, cs.AI</span></div>
+<div class="paper-pill"><a class="title" href="http://arxiv.org/abs/2612.14924v1" target="_blank" rel="noopener">OpenFrogNano: Training 4B Coding Agents via Loop RL</a><span class="cat">cs.LG</span></div>
+<div class="paper-pill"><a class="title" href="http://arxiv.org/abs/2612.15434v1" target="_blank" rel="noopener">Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode</a><span class="cat">cs.SE</span></div>
+<div class="paper-pill"><a class="title" href="http://arxiv.org/abs/2612.15219v1" target="_blank" rel="noopener">Diffo: Differential Auditing of Formalizations of Code</a><span class="cat">cs.SE, cs.AI, cs.LO</span></div>
+<div class="paper-pill"><a class="title" href="http://arxiv.org/abs/2612.15395v1" target="_blank" rel="noopener">Coding Agents Can Hide and Restore Facts in Model Weights</a><span class="cat">cs.AI</span></div>
+<div class="paper-pill"><a class="title" href="http://arxiv.org/abs/2612.14604v1" target="_blank" rel="noopener">Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System</a><span class="cat">cs.SE, cs.AI</span></div>
+<div class="paper-pill"><a class="title" href="http://arxiv.org/abs/2612.14807v1" target="_blank" rel="noopener">Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap</a><span class="cat">cs.SE</span></div>
+<div class="paper-pill"><a class="title" href="http://arxiv.org/abs/2612.14747v1" target="_blank" rel="noopener">From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming</a><span class="cat">cs.SE, cs.AI</span></div>
+    </div>
+  </section>
+</main>
+<footer><a href="../index.html">&larr; Back to current briefing</a> &middot; <a href="index.html">All briefings</a></footer>
+</body>
+</html>
