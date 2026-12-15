@@ -51,7 +51,17 @@
     "2612.16829v1",
     "2612.16993v1",
     "2612.16914v1",
-    "2612.16421v1"
+    "2612.16421v1",
+    "2612.22614v1",
+    "2612.22284v1",
+    "2612.22031v1",
+    "2612.22175v1",
+    "2612.22166v1",
+    "2612.21946v1",
+    "2612.22564v1",
+    "2612.22773v1",
+    "2612.22663v1",
+    "2612.21875v1"
   ],
   "history": [
     {
@@ -622,6 +632,111 @@
           "cats": [
             "cs.AR",
             "cs.DC"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Coding agents are becoming infrastructure to measure, secure, and benchmark, not just tools to invoke",
+      "papers": [
+        {
+          "id": "2612.22614v1",
+          "pub": "2026-12-14T16:22:26+00:00",
+          "title": "AgentTax: Understanding AI Coding Agents as an Emerged Systems Workload",
+          "link": "http://arxiv.org/abs/2612.22614v1",
+          "cats": [
+            "cs.DC"
+          ]
+        },
+        {
+          "id": "2612.22284v1",
+          "pub": "2026-12-14T13:53:05+00:00",
+          "title": "Do AI-Generated Tests Verify Anything?",
+          "link": "http://arxiv.org/abs/2612.22284v1",
+          "cats": [
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.22031v1",
+          "pub": "2026-12-14T11:34:37+00:00",
+          "title": "Structure-Aware Uncertainty in LLM Code Generation: From Error Prediction to Agentic Routing",
+          "link": "http://arxiv.org/abs/2612.22031v1",
+          "cats": [
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.22175v1",
+          "pub": "2026-12-14T12:56:41+00:00",
+          "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+          "link": "http://arxiv.org/abs/2612.22175v1",
+          "cats": [
+            "cs.CR",
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.22166v1",
+          "pub": "2026-12-14T12:53:19+00:00",
+          "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate",
+          "link": "http://arxiv.org/abs/2612.22166v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.21946v1",
+          "pub": "2026-12-14T10:40:25+00:00",
+          "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+          "link": "http://arxiv.org/abs/2612.21946v1",
+          "cats": [
+            "cs.CL",
+            "cs.AI",
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.22564v1",
+          "pub": "2026-12-14T15:55:56+00:00",
+          "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
+          "link": "http://arxiv.org/abs/2612.22564v1",
+          "cats": [
+            "cs.CL",
+            "cs.CV"
+          ]
+        },
+        {
+          "id": "2612.22773v1",
+          "pub": "2026-12-14T17:43:06+00:00",
+          "title": "Weight-Space Programming Needs a Standard Library",
+          "link": "http://arxiv.org/abs/2612.22773v1",
+          "cats": [
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.22663v1",
+          "pub": "2026-12-14T16:46:29+00:00",
+          "title": "Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists",
+          "link": "http://arxiv.org/abs/2612.22663v1",
+          "cats": [
+            "cs.CL"
+          ]
+        },
+        {
+          "id": "2612.21875v1",
+          "pub": "2026-12-14T10:00:52+00:00",
+          "title": "IterSim: Rethinking Training Simulation in the Agent Era",
+          "link": "http://arxiv.org/abs/2612.21875v1",
+          "cats": [
+            "cs.DC",
+            "cs.AI",
+            "cs.AR",
+            "cs.LG",
+            "cs.PF"
           ]
         }
       ]
