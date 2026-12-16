@@ -61,7 +61,8 @@
     "2612.22564v1",
     "2612.22773v1",
     "2612.22663v1",
-    "2612.21875v1"
+    "2612.21875v1",
+    "2612.24182v1"
   ],
   "history": [
     {
@@ -737,6 +738,22 @@
             "cs.AR",
             "cs.LG",
             "cs.PF"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "The harness, not just the model, decides whether an agent can debug your microservices",
+      "papers": [
+        {
+          "id": "2612.24182v1",
+          "pub": "2026-12-15T10:34:52+00:00",
+          "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
+          "link": "http://arxiv.org/abs/2612.24182v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI"
           ]
         }
       ]
