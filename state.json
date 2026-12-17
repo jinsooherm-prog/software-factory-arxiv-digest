@@ -62,7 +62,16 @@
     "2612.22773v1",
     "2612.22663v1",
     "2612.21875v1",
-    "2612.24182v1"
+    "2612.24182v1",
+    "2612.26833v1",
+    "2612.26814v1",
+    "2612.26545v1",
+    "2612.26329v1",
+    "2612.26678v1",
+    "2612.26905v1",
+    "2612.26679v1",
+    "2612.26703v1",
+    "2612.26660v1"
   ],
   "history": [
     {
@@ -754,6 +763,100 @@
           "cats": [
             "cs.SE",
             "cs.AI"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Coding agents are being hardened and specialized, not just made smarter",
+      "papers": [
+        {
+          "id": "2612.26833v1",
+          "pub": "2026-12-16T15:49:08+00:00",
+          "title": "When Skill Libraries Help Coding Agents: Lessons for Practice",
+          "link": "http://arxiv.org/abs/2612.26833v1",
+          "cats": [
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.26814v1",
+          "pub": "2026-12-16T15:37:50+00:00",
+          "title": "Ask2Solve: Teaching Coding Agents to Ask in Multi-Turn Conversations",
+          "link": "http://arxiv.org/abs/2612.26814v1",
+          "cats": [
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.26545v1",
+          "pub": "2026-12-16T13:20:34+00:00",
+          "title": "PruneFS: Regeneration-Aware Filesystem Checkpointing for Coding Agents",
+          "link": "http://arxiv.org/abs/2612.26545v1",
+          "cats": [
+            "cs.OS"
+          ]
+        },
+        {
+          "id": "2612.26329v1",
+          "pub": "2026-12-16T10:43:35+00:00",
+          "title": "STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning",
+          "link": "http://arxiv.org/abs/2612.26329v1",
+          "cats": [
+            "cs.LG",
+            "cs.CL"
+          ]
+        },
+        {
+          "id": "2612.26678v1",
+          "pub": "2026-12-16T14:40:02+00:00",
+          "title": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
+          "link": "http://arxiv.org/abs/2612.26678v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.26905v1",
+          "pub": "2026-12-16T16:30:46+00:00",
+          "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
+          "link": "http://arxiv.org/abs/2612.26905v1",
+          "cats": [
+            "cs.DB",
+            "cs.AI",
+            "cs.MA",
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.26679v1",
+          "pub": "2026-12-16T14:40:10+00:00",
+          "title": "From Selection to Synthesis: LLM-Guided Tuning of MPI Collectives",
+          "link": "http://arxiv.org/abs/2612.26679v1",
+          "cats": [
+            "cs.DC",
+            "cs.PF"
+          ]
+        },
+        {
+          "id": "2612.26703v1",
+          "pub": "2026-12-16T14:49:15+00:00",
+          "title": "Building Better WebAssembly Decompilers with Large Language Models",
+          "link": "http://arxiv.org/abs/2612.26703v1",
+          "cats": [
+            "cs.CR",
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.26660v1",
+          "pub": "2026-12-16T14:32:09+00:00",
+          "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+          "link": "http://arxiv.org/abs/2612.26660v1",
+          "cats": [
+            "cs.CR"
           ]
         }
       ]
