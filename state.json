@@ -71,7 +71,17 @@
     "2612.26905v1",
     "2612.26679v1",
     "2612.26703v1",
-    "2612.26660v1"
+    "2612.26660v1",
+    "2612.29384v1",
+    "2612.28863v1",
+    "2612.29262v1",
+    "2612.29124v1",
+    "2612.28888v1",
+    "2612.29338v1",
+    "2612.29125v1",
+    "2612.28639v1",
+    "2612.29408v1",
+    "2612.28293v1"
   ],
   "history": [
     {
@@ -857,6 +867,110 @@
           "link": "http://arxiv.org/abs/2612.26660v1",
           "cats": [
             "cs.CR"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "headline": "Coding agents are breaking in new ways as the field pushes them into harder, more open-ended work",
+      "papers": [
+        {
+          "id": "2612.29384v1",
+          "pub": "2026-12-17T18:49:50+00:00",
+          "title": "Self-Induced Livelock in LLM Agent Harnesses",
+          "link": "http://arxiv.org/abs/2612.29384v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI"
+          ]
+        },
+        {
+          "id": "2612.28863v1",
+          "pub": "2026-12-17T14:59:46+00:00",
+          "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+          "link": "http://arxiv.org/abs/2612.28863v1",
+          "cats": [
+            "cs.AI",
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.29262v1",
+          "pub": "2026-12-17T17:55:20+00:00",
+          "title": "Human-in-the-Loop Is Dead A Vision for the Human Role in Software Development",
+          "link": "http://arxiv.org/abs/2612.29262v1",
+          "cats": [
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.29124v1",
+          "pub": "2026-12-17T16:50:53+00:00",
+          "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+          "link": "http://arxiv.org/abs/2612.29124v1",
+          "cats": [
+            "cs.AI",
+            "cs.MA"
+          ]
+        },
+        {
+          "id": "2612.28888v1",
+          "pub": "2026-12-17T15:13:11+00:00",
+          "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+          "link": "http://arxiv.org/abs/2612.28888v1",
+          "cats": [
+            "cs.AI",
+            "cs.CL",
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.29338v1",
+          "pub": "2026-12-17T18:32:08+00:00",
+          "title": "The BESSER method: a Low-Code Workflow for Reliable Agentic Development",
+          "link": "http://arxiv.org/abs/2612.29338v1",
+          "cats": [
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.29125v1",
+          "pub": "2026-12-17T16:51:08+00:00",
+          "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+          "link": "http://arxiv.org/abs/2612.29125v1",
+          "cats": [
+            "cs.SE",
+            "cs.AI",
+            "cs.PL"
+          ]
+        },
+        {
+          "id": "2612.28639v1",
+          "pub": "2026-12-17T13:18:49+00:00",
+          "title": "Agentic Data Integration: Towards Understanding Agent-generated Code",
+          "link": "http://arxiv.org/abs/2612.28639v1",
+          "cats": [
+            "cs.CL",
+            "cs.SE"
+          ]
+        },
+        {
+          "id": "2612.29408v1",
+          "pub": "2026-12-17T18:54:49+00:00",
+          "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+          "link": "http://arxiv.org/abs/2612.29408v1",
+          "cats": [
+            "cs.CV"
+          ]
+        },
+        {
+          "id": "2612.28293v1",
+          "pub": "2026-12-17T09:55:12+00:00",
+          "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
+          "link": "http://arxiv.org/abs/2612.28293v1",
+          "cats": [
+            "cs.AI"
           ]
         }
       ]
